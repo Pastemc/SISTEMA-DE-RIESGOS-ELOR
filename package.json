@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "html-react-parser": "^6.1.0",
+    "sweetalert2": "^11.26.24"
+  }
+}
