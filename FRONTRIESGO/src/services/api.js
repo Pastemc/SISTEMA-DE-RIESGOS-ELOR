@@ -1,7 +1,10 @@
 import axios from 'axios';
 
+// Cambia esto a tu IP real de la red
+const API_BASE_URL = 'http://10.117.8.216:8000/api';
+
 const api = axios.create({
-  baseURL: 'http://127.0.0.1:8000/api',
+  baseURL: API_BASE_URL,
   headers: {
     'Content-Type': 'application/json',
   },
@@ -30,7 +33,8 @@ api.interceptors.response.use(
 
       try {
         const refreshToken = localStorage.getItem('refresh_token');
-        const response = await axios.post('http://127.0.0.1:8000/api/token/refresh/', {
+        // Cambia también esta URL para que use la IP
+        const response = await axios.post(`${API_BASE_URL}/token/refresh/`, {
           refresh: refreshToken,
         });
 

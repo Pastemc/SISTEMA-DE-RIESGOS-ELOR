@@ -17,7 +17,6 @@ DEBUG = True
 
 ALLOWED_HOSTS = [
     'localhost',
-    '127.0.0.1',
     '10.117.8.216',
 ]
 
@@ -88,7 +87,7 @@ DATABASES = {
         'NAME': 'riesgo',
         'USER': 'root',
         'PASSWORD': '12345678',
-        'HOST': '127.0.0.1',
+        'HOST': '10.117.8.216',
         'PORT': '3306',
     }
 }
